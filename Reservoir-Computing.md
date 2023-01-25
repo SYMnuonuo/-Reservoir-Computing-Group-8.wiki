@@ -19,8 +19,10 @@ Reservoir computing is an approach to make machine learning algorithms run faste
 
 4. Simulations
 
-Figures below show the performance comparison of reservoir computing and commonly-used alternative methods in audio prediction. To compare the methods, two different audio examples were taken from [1](the links for the audio is provided below) both with a duration of five seconds and a sampling rate of 44100 Hz. The first one is a short recording of a Jazz quartet and the second an orchestra composition by Beethoven. 27 dropout were generated at random locations within each audiofile, resulting in two percent of corrupted audio. A short extract with dropouts from the first audio example is shown in Figure 3. The prediction performance of reservoir computing for both examples is compared to two commonly used alternative models: a pattern matching algorithm (PatMat) and a linear autoregressive (AR) model.
+Figures below show the performance comparison of reservoir computing and commonly-used alternative methods in audio prediction. To compare the methods, two different audio examples were taken from [1](the links > > 
+***
+for the audio is provided below) both with a duration of five seconds and a sampling rate of 44100 Hz. The first one is a short recording of a Jazz quartet and the second an orchestra composition by Beethoven. 27 dropout were generated at random locations within each audiofile, resulting in two percent of corrupted audio. A short extract with dropouts from the first audio example is shown in Figure 3. The prediction performance of reservoir computing for both examples is compared to two commonly used alternative models: a pattern matching algorithm (PatMat) and a linear autoregressive (AR) model.
 
-![1674640547247](https://user-images.githubusercontent.com/123546909/214533130-3ded434a-6f3f-4d65-9e09-5a2559070f88.png)
-
+Figure 1: Extract from the Jazz audio example of the nonlinear
+![image](https://user-images.githubusercontent.com/123546909/214534078-91f916cc-c9e9-4ffc-a95d-fbb8518f667c.png)
 
