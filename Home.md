@@ -9,11 +9,11 @@ Reservoir computing is an approach to make machine learning algorithms run faste
 
 
 3. Application areas
-	Many things normal neural networks can do
-	Classification (image, speech, etc.)
-	Excellent for processing time-domain data
-	Nonlinear forecasting
-	Nonlinear control
+* Many things normal neural networks can do
+* Classification (image, speech, etc.)
+* Excellent for processing time-domain data
+* Nonlinear forecasting
+* Nonlinear control
 
 4. Simulations
 Figures below show the performance comparison of reservoir computing and commonly-used alternative methods in audio prediction. To compare the methods, two different audio examples were taken from [1](the links for the audio is provided below) both with a duration of five seconds and a sampling rate of 44100 Hz. The first one is a short recording of a Jazz quartet and the second an orchestra composition by Beethoven. 27 dropout were generated at random locations within each audiofile, resulting in two percent of corrupted audio. A short extract with dropouts from the first audio example is shown in Figure 3. The prediction performance of reservoir computing for both examples is compared to two commonly used alternative models: a pattern matching algorithm (PatMat) and a linear autoregressive (AR) model.
@@ -21,7 +21,7 @@ Figures below show the performance comparison of reservoir computing and commonl
 
 Figure 1: Extract from the Jazz audio example of the nonlinear
 audio prediction task. Dropouts are marked with dotted lines.
-![image](https://user-images.githubusercontent.com/123546909/214536489-630ef007-51ff-44e8-925d-d4332fb8f5f1.png)
+![image](https://user-images.githubusercontent.com/123546909/214537096-7df0b7fd-60ce-4347-a22e-25558f609051.png)
 
 Table 2: Test error NRMSEtest calculated from the dropout regions
 of both audio examples of the nonlinear audio prediction
@@ -33,7 +33,15 @@ signal is plotted in light gray, the predicted signal in dark gray.
 Beginning and ending of the dropout is marked with dotted lines.
 ![image](https://user-images.githubusercontent.com/123546909/214536547-adb81651-cdc7-4f88-98b2-e7c1590c517f.png)
 
-
+[Original Beethoven](https://github.com/SYMnuonuo/-Reservoir-Computing-Group-8/blob/main/Original%20Jazz.wav)
+[Dropouts Beethoven](https://github.com/SYMnuonuo/-Reservoir-Computing-Group-8/blob/main/Dropouts%20Beethoven.wav)
+[Reservoir Computing Beethoven](https://github.com/SYMnuonuo/-Reservoir-Computing-Group-8/blob/main/ReservoirComputing%20Beethoven.wav)
+[AR Beethoven](https://github.com/SYMnuonuo/-Reservoir-Computing-Group-8/blob/main/AR%20Beethoven.wav)
+[PatMat Beethoven](https://github.com/SYMnuonuo/-Reservoir-Computing-Group-8/blob/main/PatMat%20Beethoven.wav)
+[Dropouts Jazz](https://github.com/SYMnuonuo/-Reservoir-Computing-Group-8/blob/main/Dropouts%20Jazz.wav)
+[Reservoir Computing Jazz](https://github.com/SYMnuonuo/-Reservoir-Computing-Group-8/blob/main/ReservoirComputing%20Jazz.wav)
+[AR Jazz](https://github.com/SYMnuonuo/-Reservoir-Computing-Group-8/blob/main/AR%20Jazz.wav)
+[PatMat Jazz](https://github.com/SYMnuonuo/-Reservoir-Computing-Group-8/blob/main/PatMat%20Jazz.wav)
 
 
 
