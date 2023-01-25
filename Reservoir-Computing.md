@@ -23,8 +23,22 @@ Figures below show the performance comparison of reservoir computing and commonl
 ***
 for the audio is provided below) both with a duration of five seconds and a sampling rate of 44100 Hz. The first one is a short recording of a Jazz quartet and the second an orchestra composition by Beethoven. 27 dropout were generated at random locations within each audiofile, resulting in two percent of corrupted audio. A short extract with dropouts from the first audio example is shown in Figure 3. The prediction performance of reservoir computing for both examples is compared to two commonly used alternative models: a pattern matching algorithm (PatMat) and a linear autoregressive (AR) model.
 
-Figure 1: Extract from the Jazz audio example of the nonlinear        Table 1: Test error NRMSEtest calculated from the dropout regions of both audio examples of the nonlinear audio prediction
-task.
+Figure 1: Extract from the Jazz audio example of the nonlinear        
 
 ![image](https://user-images.githubusercontent.com/123546909/214534078-91f916cc-c9e9-4ffc-a95d-fbb8518f667c.png)
+
+Table 1: Test error NRMSEtest calculated from the dropout regions of both audio examples of the nonlinear audio prediction
+task.
+
+![image](https://user-images.githubusercontent.com/123546909/214534309-1cb66b77-6d09-4cfc-88bf-b51a76fc9d7e.png)
+
+
+Figure 4: Example dropout of the audio prediction task. The original
+signal is plotted in light gray, the predicted signal in dark gray.
+Beginning and ending of the dropout is marked with dotted lines.
+
+![image](https://user-images.githubusercontent.com/123546909/214534397-14645e60-9b44-4509-8b94-067fb9dd4675.png)
+
+
+
 
