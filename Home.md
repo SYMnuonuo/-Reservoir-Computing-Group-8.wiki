@@ -29,6 +29,7 @@ Figure 1: Extract from the Jazz audio example of the nonlinear audio prediction 
 ![image](https://user-images.githubusercontent.com/123546909/214537096-7df0b7fd-60ce-4347-a22e-25558f609051.png)
 
 Table 1: Test error NRMSEtest calculated from the dropout regions of both audio examples of the nonlinear audio prediction task.
+
 ![image](https://user-images.githubusercontent.com/123546909/214536509-6fcfc0fd-70d2-4a04-be69-7cc3011acd30.png)
 
 Figure 2: Example dropout of the audio prediction task. The original signal is plotted in light gray, the predicted signal in dark gray.
