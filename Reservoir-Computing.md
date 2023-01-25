@@ -19,9 +19,7 @@ Reservoir computing is an approach to make machine learning algorithms run faste
 
 4. Simulations
 
-Figures below show the performance comparison of reservoir computing and commonly-used alternative methods in audio prediction. To compare the methods, two different audio examples were taken from [1](the links > > 
-***
-for the audio is provided below) both with a duration of five seconds and a sampling rate of 44100 Hz. The first one is a short recording of a Jazz quartet and the second an orchestra composition by Beethoven. 27 dropout were generated at random locations within each audiofile, resulting in two percent of corrupted audio. A short extract with dropouts from the first audio example is shown in Figure 3. The prediction performance of reservoir computing for both examples is compared to two commonly used alternative models: a pattern matching algorithm (PatMat) and a linear autoregressive (AR) model.
+Figures below show the performance comparison of reservoir computing and commonly-used alternative methods in audio prediction. To compare the methods,two different audio examples were taken from [1](the links for the audio is provided below) both with a duration of five seconds and a sampling rate of 44100 Hz. The first one is a short recording of a Jazz quartet and the second an orchestra composition by Beethoven. 27 dropout were generated at random locations within each audiofile, resulting in two percent of corrupted audio. A short extract with dropouts from the first audio example is shown in Figure 3. The prediction performance of reservoir computing for both examples is compared to two commonly used alternative models: a pattern matching algorithm (PatMat) and a linear autoregressive (AR) model.
 
 Figure 1: Extract from the Jazz audio example of the nonlinear        
 
@@ -38,6 +36,10 @@ signal is plotted in light gray, the predicted signal in dark gray.
 Beginning and ending of the dropout is marked with dotted lines.
 
 ![image](https://user-images.githubusercontent.com/123546909/214534397-14645e60-9b44-4509-8b94-067fb9dd4675.png)
+
+To conclude that reservoir computing is the optimal method for audio prediction with the least errors.
+
+The links for the audios:
 
 
 
