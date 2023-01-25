@@ -39,6 +39,7 @@ Beginning and ending of the dropout is marked with dotted lines.
 
 To conclude that reservoir computing is the optimal method for audio prediction with the least errors.
 
+The links for the audios:
 
 [Original Beethoven](https://github.com/SYMnuonuo/-Reservoir-Computing-Group-8/blob/main/Original%20Jazz.wav)
 
