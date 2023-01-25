@@ -11,11 +11,11 @@ Reservoir computing is an approach to make machine learning algorithms run faste
  
 
 3. Application areas
-* 	Many things normal neural networks can do
-* 	Classification (image, speech, etc.)
-* 	Excellent for processing time-domain data
-* 	Nonlinear forecasting
-* 	Nonlinear control
+* 	Many things normal neural networks can do
+* 	Classification (image, speech, etc.)
+* 	Excellent for processing time-domain data
+*       Nonlinear forecasting
+* 	Nonlinear control
 
 4. Simulations
 
