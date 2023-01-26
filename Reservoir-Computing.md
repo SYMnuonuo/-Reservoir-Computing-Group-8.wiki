@@ -3,8 +3,11 @@
 Reservoir computing is an approach to make machine learning algorithms run faster. The word reservoir refers to a dynamical system. The reservoir consists of a bunch of recurrently connected units that are connected randomly. Reservoir computing is a novel approach to recurrent neural network training with the advantage of a very simple and linear learning algorithm. It can in theory approximate arbitrary nonlinear dynamical systems with arbitrary precision, has an inherent temporal processing capability and is therefore well suited for many nonlinear audio processing problems. Always when nonlinear relationships are present in the data and time information is crucial, reservoir computing can be applied.
 ***
 
+2. why is it a powerful tool? 
 
-2. Difference between Traditional ANN Approach and Reservoir Approach
+The function of the reservoir can be compared to that of the kernel in support vector machines be compared to that of the kernel in support vector machines [7], with the crucial difference that reservoirs are inherently temporal and therefore well suited for audio signals: inputs drive the non linear reservoir and produce a high-dimensional dynamical ”echo response”, which is used as a non-orthogonal basis to reconstruct the desired output signals by a linear combination. This strategy has the advantage that the recurrent network is fixed and simple offline or online algorithms for linear regression can compute the output weights, therefore training cannot get stuck in a local minima. It has been demonstrated on a number of benchmark tasks, that reservoir computing methods are often able to vastly outperform other state-of-the-art algorithms for nonlinear dynamical system modeling.
+
+3. Difference between Traditional ANN Approach and Reservoir Approach
 
 ![image](https://user-images.githubusercontent.com/123546909/214536255-7379b7b6-4ffe-484e-b68b-1488a6e76c18.png)
 ![image](https://user-images.githubusercontent.com/123546909/214536278-380519b9-8710-4bd4-a959-0c3fcab1dc81.png)
@@ -12,7 +15,7 @@ Reservoir computing is an approach to make machine learning algorithms run faste
 
 
 
-3. Application areas
+4. Application areas
 * Many things normal neural networks can do
 * Classification (image, speech, etc.)
 * Excellent for processing time-domain data
@@ -21,7 +24,7 @@ Reservoir computing is an approach to make machine learning algorithms run faste
 ***
 
 
-4. Simulations in audio prediction
+5. Simulations in audio prediction
 
 Figures below show the performance comparison of reservoir computing and commonly-used alternative methods in audio prediction. To compare the methods, two different audio examples were taken from [1](the links for the audio is provided below) both with a duration of five seconds and a sampling rate of 44100 Hz. The first one is a short recording of a Jazz quartet and the second an orchestra composition by Beethoven. 27 dropout were generated at random locations within each audiofile, resulting in two percent of corrupted audio. A short extract with dropouts from the first audio example is shown in Figure 3. The prediction performance of reservoir computing for both examples is compared to two commonly used alternative models: a pattern matching algorithm (PatMat) and a linear autoregressive (AR) model.
 
