@@ -6,6 +6,8 @@ Reservoir computing is an approach to make machine learning algorithms run faste
 2. why is it a powerful tool? 
 
 The function of the reservoir can be compared to that of the kernel in support vector machines be compared to that of the kernel in support vector machines [7], with the crucial difference that reservoirs are inherently temporal and therefore well suited for audio signals: inputs drive the non linear reservoir and produce a high-dimensional dynamical ”echo response”, which is used as a non-orthogonal basis to reconstruct the desired output signals by a linear combination. This strategy has the advantage that the recurrent network is fixed and simple offline or online algorithms for linear regression can compute the output weights, therefore training cannot get stuck in a local minima. It has been demonstrated on a number of benchmark tasks, that reservoir computing methods are often able to vastly outperform other state-of-the-art algorithms for nonlinear dynamical system modeling.
+***
+
 
 3. Difference between Traditional ANN Approach and Reservoir Approach
 
