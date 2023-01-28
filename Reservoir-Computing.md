@@ -32,27 +32,13 @@ To be able to compare the results of different algorithms, the
 normalized root mean square error (NRMSE), a common error
 measure in machine learning, will be used in the first two experiments.
 The NRMSE between a target signal ytarget(n) and a
-generated signal y(n) for n = 0; : : : ; ~N
-􀀀 1 is calculated with
-NRMSE =
-vuut
-1
-~N
-2
-target
-~N
-X􀀀1
-n=0
-(ytarget(n) 􀀀 y(n))2: (4)
-Here the squared difference of target and generated signal is normalized
-with the variance of the target signal 2
-target, which is
-advantageous when using signals with different amplitudes. However,
-note the the NRMSE might not be the best choice for comparing
-the perception of different sounds. Audio signals that are
-very close in terms of temporal waveforms may be very different
-from a perceptual point of view, therefore subjective listening tests
-should be used for evaluation in a more comprehensive study.
+generated signal y(n) for n = 0,..., ~N-1 is calculated with
+
+![1674903231957](https://user-images.githubusercontent.com/123546909/215262770-fbd2a4a1-3ed1-412b-a7d2-474d1684009b.png)
+
+Here the squared difference of target and generated signal is normalized with the variance of the target signal 2
+target, which is advantageous when using signals with different amplitudes. However, note the the NRMSE might not be the best choice for comparing
+the perception of different sounds. Audio signals that are very close in terms of temporal waveforms may be very different from a perceptual point of view, therefore subjective listening tests should be used for evaluation in a more comprehensive study.
 
 Figures below show the performance comparison of reservoir computing and commonly-used alternative methods in audio prediction. To compare the methods, two different audio examples were taken from [1](the links for the audio is provided below) both with a duration of five seconds and a sampling rate of 44100 Hz. The first one is a short recording of a Jazz quartet and the second an orchestra composition by Beethoven. 27 dropout were generated at random locations within each audiofile, resulting in two percent of corrupted audio. A short extract with dropouts from the first audio example is shown in Figure 3. The prediction performance of reservoir computing for both examples is compared to two commonly used alternative models: a pattern matching algorithm (PatMat) and a linear autoregressive (AR) model.
 
