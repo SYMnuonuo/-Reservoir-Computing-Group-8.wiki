@@ -1,3 +1,6 @@
+You could download our paper from: 
+[Reservoir Computing Paper ](https://github.com/SYMnuonuo/-Reservoir-Computing-Group-8/blob/0032d5842248c0ea4c71cb88beb6389dfb755a6f/Reservoir%20Computing.pdf)
+
 1. What is reservoir computing?
 
 Reservoir computing is an approach to make machine learning algorithms run faster. The word reservoir refers to a dynamical system. The reservoir consists of a bunch of recurrently connected units that are connected randomly. Reservoir computing is a novel approach to recurrent neural network training with the advantage of a very simple and linear learning algorithm. It can in theory approximate arbitrary nonlinear dynamical systems with arbitrary precision, has an inherent temporal processing capability and is therefore well suited for many nonlinear audio processing problems. Always when nonlinear relationships are present in the data and time information is crucial, reservoir computing can be applied.
