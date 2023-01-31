@@ -82,7 +82,7 @@ The links for the audios:
 ***
 
 
-**References: [1]**
+**References:**
 
 [1] Herbert Jaeger, “The “echo state” approach to analysing and training recurrent neural networks,” Tech. Rep., 2001, German National Research Center for Information Technology Bremen.
 
