@@ -79,12 +79,19 @@ The links for the audios:
 [AR Jazz](https://github.com/SYMnuonuo/-Reservoir-Computing-Group-8/blob/main/AR%20Jazz.wav)
 
 [PatMat Jazz](https://github.com/SYMnuonuo/-Reservoir-Computing-Group-8/blob/main/PatMat%20Jazz.wav)
+***
+
 
 **References: [1]**
+
 [1] Herbert Jaeger, “The “echo state” approach to analysing and training recurrent neural networks,” Tech. Rep., 2001, German National Research Center for Information Technology Bremen.
-[2] Herbert Jaeger, “A tutorial on training recurrent neural networks, covering bppt, rtrl, ekf and the “echo state network” approach,” Tech. Rep., 2002, German National Research Center for Information Technology Bremen,
+
+[2] Herbert Jaeger, “A tutorial on training recurrent neural networks, covering bppt, rtrl, ekf and the “echo state network” approach,” Tech. Rep., 2002, German National Research Center for Information Technology Bremen
+
 [3] Georg Holzmann, RESERVOIR COMPUTING: A POWERFUL BLACK-BOX FRAMEWORK FORNONLINEAR AUDIO PROCESSING, Italy, September 1-4, 2009
+
 [4] Reservoir Computing with Autonomous Boolean Networks on Field Programmable Gate Arrays, links: https://www.youtube.com/watch?v=KSsLoSmIkMc&list=PLArBKNfJxuun5N23FiOzKTZBcETDzZvGx&index=1
+
 [5] Reservoir Computing with Superconducting Circuits, links: https://www.youtube.com/watch?v=1bWjyQ1326g&list=PLArBKNfJxuun5N23FiOzKTZBcETDzZvGx&index=3
 
 
